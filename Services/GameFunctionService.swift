@@ -1,10 +1,3 @@
-//
-//  GameFunctionService.swift
-//  TaskForge
-//
-//  Created by csuftitan on 12/5/26.
-//
-
 
 import Foundation
 import FirebaseFunctions
